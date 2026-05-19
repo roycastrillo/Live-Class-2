@@ -30,7 +30,10 @@
                 <div className="card">
                     {/* Curly braces { } let you insert JavaScript expressions into JSX */}
                     <h1 className="card-title">{title}</h1>
-                    <p className="card-price">{price}</p>
+                    <p className="card-price">
+                        <span className="card-price-amount">{price}</span>
+                        <span className="card-price-period">{pricePeriod}</span>
+                            </p>
                     <div className="card-content">
                         <p className="includes-text">{includesText}</p>
                         <ul className="features-list">
@@ -56,6 +59,7 @@
             const hobbyPlan = {
                 title: 'Hobby',
                 price: 'Free',
+                pricePeriod: null,
                 includesText: 'Includes:',
                 features: ['No credit card required', 
                             'Limited Agent requests',
@@ -66,6 +70,7 @@
             const proPlan = {
                 title: 'Pro',
                 price: '$20/mo.',
+                pricePeriod: '/mo',
                 includesText: 'Everything in Hobby, plus:',
                 features: [
                     'Extended limits on Agent',
@@ -79,6 +84,7 @@
             const enterprisePlan = {
                 title: 'Enterprise',
                 price: 'Custom',
+                pricePeriod: null,
                 includesText: 'Everything in Pro, plus:',
                 features: [
                     'SSO and advanced security',
